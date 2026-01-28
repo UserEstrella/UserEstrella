@@ -1,4 +1,24 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Stella</h1>
+
+<p align="center">
+🎓 Computer Science Engineering Student | 💻 Web & Mobile Developer
+</p>
+<p align="center">
+  <img src="devops.jpg" height="500">
+</p>
+
+<hr/>
+
+<h2 align="center">🚀 Skills</h2>
+
+<p align="center">
+<b>Languages:</b> Java, Python, PHP, JavaScript, Dart<br/>
+<b>Frameworks:</b> Laravel, Flutter, React<br/>
+<b>Databases:</b> MySQL, PostgreSQL, Firebase<br/>
+<b>Cloud & Tools:</b> AWS, Git, Postman<br/>
+<b>IDE:</b> Android Studio, VS Code, IntelliJ, Eclipse
+</p>
+
 
 <!--
 **UserEstrella/UserEstrella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
