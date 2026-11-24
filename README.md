@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Stella</h1>
 
 <p align="center">
-🎓 Computer Science Engineering Student | 💻 Web & Mobile Developer
+🎓 Computer Science Engineering Student | 💻 Web & Mobile Developer | DevOps Engineer
 </p>
 <p align="center">
   <img src="devops.jpg" height="500">
@@ -14,8 +14,9 @@
 <p align="center">
 <b>Languages:</b> Java, Python, PHP, JavaScript, Dart<br/>
 <b>Frameworks:</b> Laravel, Flutter, React<br/>
-<b>Databases:</b> MySQL, PostgreSQL, Firebase<br/>
-<b>Cloud & Tools:</b> AWS, Git, Postman<br/>
+<b>Databases:</b> MySQL, PostgreSQL, MongoDB, Firebase<br/>
+<b>Cloud & DevOps:</b> AWS, Docker, Kubernetes, Ansible<br/>
+<b>Tools:</b> Git, Postman<br/>
 <b>IDE:</b> Android Studio, VS Code, IntelliJ, Eclipse
 </p>
 
